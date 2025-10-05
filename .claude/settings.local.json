@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//media/antonio/1607-2463/Cesun/Cesun Noveno Cuatrimestre/Desarrollo De Apps Mòviles 1/**)",
+      "Bash(tree:*)",
+      "Bash(mkdir:*)",
+      "Bash(./gradlew build:*)",
+      "Read(//usr/lib/**)",
+      "Bash(find:*)",
+      "Bash(./gradlew compileDebugKotlin:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(./gradlew:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
